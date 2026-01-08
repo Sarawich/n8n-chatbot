@@ -6,7 +6,7 @@ export const ChatWidget = () => {
   useEffect(() => {
     createChat({
       // 1. เอา Production URL จาก n8n มาใส่ตรงนี้
-      webhookUrl: 'https://sand21.app.n8n.cloud/webhook/99f1100e-e91a-4ea9-aa8a-531aa06ada36', 
+      webhookUrl: 'http://localhost:5678/webhook/99f1100e-e91a-4ea9-aa8a-531aa06ada36' , 
       
       // 2. ตั้งค่าให้เป็นแบบ Popup มุมขวาล่าง (Window Mode)
       mode: 'window', 
